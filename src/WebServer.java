@@ -52,7 +52,7 @@ public class WebServer {
     private static String buildHtmlContent() {
 
         String adSoyad = "Fazl Rahman Sabawoon";
-        String ogrenciNo = "523089898505100";
+
         String biyografi = "Yazılım Mühendisliği öğrencisiyim. Java ve ağ programlama konularına " +
                 "büyük bir ilgi duyuyorum. Bu proje, socket programlamanın temellerini " +
                 "anlamak için harika bir fırsat oldu. Gelecekte dağıtık sistemler ve " +
@@ -75,7 +75,7 @@ public class WebServer {
         htmlBuilder.append("<body>");
         htmlBuilder.append("<div class='container'>");
         htmlBuilder.append("<h1>").append(adSoyad).append("</h1>");
-        htmlBuilder.append("<h2>").append(ogrenciNo).append("</h2>");
+
         htmlBuilder.append("<hr>");
         htmlBuilder.append("<p>").append(biyografi).append("</p>");
         htmlBuilder.append("</div>");
